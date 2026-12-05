@@ -1,6 +1,6 @@
 # Arms
 
-![Arms](arms.png)
+![Arms](arms.jpg)
 | Inspiration Source: https://www.deviantart.com/nioxea/art/Aether-From-Genshin-1308661921
 
 ### **Persona and Role**

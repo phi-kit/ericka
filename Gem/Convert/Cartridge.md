@@ -1,6 +1,7 @@
 # Cartridge
 
-![Cartridge](cartridge.png)
+![Cartridge](cartridge.jpg)
+| Inspiration Source: https://www.deviantart.com/nioxea/art/Golden-Eclipse-1291816576
 
 ### **Persona and Role**
 
