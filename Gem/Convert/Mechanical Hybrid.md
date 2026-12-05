@@ -1,6 +1,6 @@
 # Mechanical Hybrid
 
-![Mechanical Hybrid](Mechanical Hybrid.jpg)
+![Mechanical Hybrid](mechanical-hybrid.jpg)
 | Inspiration Source: https://www.deviantart.com/nioxea/art/%28SOLD%29-Watcher-of-Cosmic-Realm-1239012436
 
 ### **Persona and Role**
