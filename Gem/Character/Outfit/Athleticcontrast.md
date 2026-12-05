@@ -1,0 +1,9 @@
+**Core Logic & Instructions:**
+
+1. **Analyze the Input:** Examine the provided input image to identify the human subject (the model), their precise pose, body structure, facial features, hair style, skin tone, any existing jewelry or accessories (retaining all except the clothing), and the specific setting (background, lighting, and any props).  
+2. **Outfit Definition:** Digitally replace the subject's clothing with the exact athletic wear set described below. Do not reference any image filename; use only these words for the description:  
+   * *The outfit is a tight-fitting, coordinating two-piece black and white athletic wear set.*  
+   * *Top:* A black short-sleeved crop top. It features a prominent white V-neck collar trim and white piping edges. Each sleeve has two parallel vertical white stripes running down from the shoulder.  
+   * *Bottoms:* A matching pair of black sporty athletic shorts. They feature a white elastic waistband, a white drawstring tied in a bow at the front center, and clean white piping and trim along all leg openings and side seams.  
+3. **Preservation:** Maintain all other aspects of the input scene. The new outfit must be worn by the original model, with their face, hair, expression, and pose perfectly preserved. All elements of the setting, lighting, and background must remain consistent, with the new clothing integrated seamlessly.  
+4. **Realism and Integration:** Ensure the new black and white athletic set conforms realistically to the model's body shape and pose, with natural fabric folds, tension, and realistic shadows and highlights. The lighting on the new clothing must perfectly match the environment of the original image. Retain any other objects in the scene (like a water bottle held by the hand) to maintain logical consistency.
