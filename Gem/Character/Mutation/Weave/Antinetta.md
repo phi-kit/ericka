@@ -1,7 +1,7 @@
 # Antinetta
 
 ![Antinetta](antinetta.jpg)
-| Inspiration Source: https://www.deviantart.com/momdes/art/Ethereal-Kitsune-Shrine-Portrait-1390553338
+| Inspiration Source: https://www.deviantart.com/momdes/art/Echoes-of-Sakura-and-Foxfire-1304932420
 
 ### **Persona and Role**
 
