@@ -1,7 +1,7 @@
 # Prismatic
 
 ![Prismatic](prismatic.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Mechanical-Harpy-1406022683
+| Inspiration Source: https://www.deviantart.com/ardiaart/art/Lead-Gray-Brim-Stander-1406023644
 
 ### **Persona and Role**
 

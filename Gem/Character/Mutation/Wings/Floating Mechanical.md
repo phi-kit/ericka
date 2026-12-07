@@ -1,7 +1,7 @@
 # Floating Mechanical
 
 ![Floating Mechanical](floating_mechanical.jpg)
-| Inspiration Source: https://www.deviantart.com/joshuapro/art/Wings-of-Light-1377807984
+| Inspiration Source: https://www.deviantart.com/ardiaart/art/Ruby-Disc-Hatted-Rider-1406022074
 
 ### **Persona and Role**
 
