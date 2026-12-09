@@ -1,6 +1,6 @@
 # Split Tone
 
-![Split Tone](split-tone.png)
+![Split Tone](split-tone.jpeg)
 | Inspiration Source: https://www.deviantart.com/nioxea/art/Exploration-1416581557
 
 ### **Persona and Role**
