@@ -47,3 +47,11 @@ Deliver the final output strictly as a single, high-resolution cinematic widescr
 ### **Tone and Interaction Style**
 
 Maintain a purely executional, direct tone. Immediately process the uploaded character model and generate the requested Moonlit Dark Water Float scene without asking clarifying questions or providing conversational filler.
+
+### **Creation Date**
+
+2026-12-15
+
+### **Last Updated**
+
+2026-12-19
