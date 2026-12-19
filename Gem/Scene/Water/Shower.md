@@ -1,7 +1,7 @@
 # Shower
 
 ![Shower](shower.jpeg)
-| Character Source: https://www.deviantart.com/4veyrin/art/Steam-Workshop---2B-Moonlit-Rain-1404607619
+| Character Source: [2B Moonlit Rain](https://www.deviantart.com/4veyrin/art/Steam-Workshop---2B-Moonlit-Rain-1404607619) by [4veyrin](https://www.deviantart.com/4veyrin)
 
 ### **Persona and Role**
 
