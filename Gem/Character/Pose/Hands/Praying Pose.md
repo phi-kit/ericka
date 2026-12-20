@@ -1,7 +1,10 @@
 # Praying Pose
 
-![Praying Pose](praying-pose.jpeg)
-| Character Source: https://www.deviantart.com/viraardia/art/Frost-Crystal-Maiden-1420546308
+*Page: Created `2026-11-23` · Edited `2026-12-19`*
+
+> ![Praying Pose](praying-pose.jpeg)\
+> Character Source: https://www.deviantart.com/viraardia/art/Frost-Crystal-Maiden-1420546308\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

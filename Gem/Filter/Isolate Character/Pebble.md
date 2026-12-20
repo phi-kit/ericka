@@ -1,7 +1,10 @@
 # Pebble
 
-![Pebble](pebble.jpg)
-| Inspiration Source: https://www.deviantart.com/pebano1/art/Columbina-1418152175
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
+
+> ![Pebble](pebble.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/pebano1/art/Columbina-1418152175
 
 ### **Persona and Role**
 

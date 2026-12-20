@@ -1,7 +1,10 @@
 # Baseline
 
-![Baseline](baseline.jpg)
-| Inspiration Source: https://www.deviantart.com/jenniferskydawn/art/A-Cosmic-Stroll-Through-Midnight-Blossoms-1410070512
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
+
+> ![Baseline](baseline.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/jenniferskydawn/art/A-Cosmic-Stroll-Through-Midnight-Blossoms-1410070512
 
 ### **Persona and Role**
 

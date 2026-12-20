@@ -1,7 +1,10 @@
 # Mechanical Hybrid
 
-![Mechanical Hybrid](mechanical-hybrid.jpg)
-| Inspiration Source: https://www.deviantart.com/nioxea/art/%28SOLD%29-Watcher-of-Cosmic-Realm-1239012436
+*Page: Created `2026-12-04` · Edited `2026-12-19`*
+
+> ![Mechanical Hybrid](mechanical-hybrid.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/nioxea/art/%28SOLD%29-Watcher-of-Cosmic-Realm-1239012436
 
 ### **Persona and Role**
 

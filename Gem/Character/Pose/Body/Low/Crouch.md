@@ -1,7 +1,10 @@
 # Crouch
 
-![Crouch](crouch.jpg)
-| Inspiration Source: https://www.deviantart.com/nioxea/art/Fragments-1301554890
+*Page: Created `2026-11-30` · Edited `2026-12-19`*
+
+> ![Crouch](crouch.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/nioxea/art/Fragments-1301554890
 
 ### **Persona and Role**
 

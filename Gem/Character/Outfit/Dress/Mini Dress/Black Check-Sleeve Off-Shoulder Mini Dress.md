@@ -1,7 +1,10 @@
 # Black Check-Sleeve Off-Shoulder Mini Dress
 
-![Black Check-Sleeve Off-Shoulder Mini Dress](black-check-sleeve-off-shoulder-mini-dress.jpeg)
-| Character Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-12-13` · Edited `2026-12-19`*
+
+> ![Black Check-Sleeve Off-Shoulder Mini Dress](black-check-sleeve-off-shoulder-mini-dress.jpeg)\
+> Character Source: https://www.pinterest.com/pin/158400111891736672/\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

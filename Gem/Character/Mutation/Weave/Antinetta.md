@@ -1,7 +1,10 @@
 # Antinetta
 
-![Antinetta](antinetta.jpg)
-| Inspiration Source: https://www.deviantart.com/momdes/art/Echoes-of-Sakura-and-Foxfire-1304932420
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Antinetta](antinetta.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/momdes/art/Echoes-of-Sakura-and-Foxfire-1304932420
 
 ### **Persona and Role**
 

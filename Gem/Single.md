@@ -1,8 +1,10 @@
-## Request
+# Single
 
-Gem: Do an extreme close up of half a face with focus on one eye. Enhance the details of the image. Allow the face and hair to be cropped out. Keep orientation right side up. Keep the image true to the style of the original image.
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
 
-## Response
+> ![Single](single.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

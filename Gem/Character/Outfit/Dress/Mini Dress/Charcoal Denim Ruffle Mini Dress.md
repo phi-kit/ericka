@@ -1,7 +1,10 @@
 # Charcoal Denim Ruffle Mini Dress
 
-![Charcoal Denim Ruffle Mini Dress](charcoal-denim-ruffle-mini-dress.jpeg)
-| Character Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-12-13` · Edited `2026-12-19`*
+
+> ![Charcoal Denim Ruffle Mini Dress](charcoal-denim-ruffle-mini-dress.jpeg)\
+> Character Source: https://www.pinterest.com/pin/158400111891736672/\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

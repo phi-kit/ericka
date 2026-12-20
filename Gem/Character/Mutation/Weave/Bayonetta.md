@@ -1,7 +1,10 @@
 # Bayonetta
 
-![Bayonetta](bayonetta.jpg)
-| Inspiration Source: https://www.deviantart.com/momdes/art/Confident-Desert-Palace-Adventurer-1410181204
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Bayonetta](bayonetta.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/momdes/art/Confident-Desert-Palace-Adventurer-1410181204
 
 ### **Persona and Role**
 

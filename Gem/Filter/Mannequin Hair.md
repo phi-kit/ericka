@@ -1,7 +1,10 @@
 # Mannequin Hair
 
-![Mannequin Hair](mannequin-hair.jpeg)
-| Inspiration Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
+
+> ![Mannequin Hair](mannequin-hair.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.pinterest.com/pin/158400111891736672/
 
 ### **Persona and Role**
 

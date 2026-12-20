@@ -1,7 +1,10 @@
 # Wall Lean
 
-![Wall Lean](wall-lean.jpeg)
-| Character Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-12-04` · Edited `2026-12-19`*
+
+> ![Wall Lean](wall-lean.jpeg)\
+> Character Source: https://www.pinterest.com/pin/158400111891736672/\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

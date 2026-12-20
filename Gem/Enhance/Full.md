@@ -1,7 +1,10 @@
 # Full
 
-![Full](full.jpg)
-| Inspiration Source: https://www.deviantart.com/nioxea/art/Nocturne-Unbound-1217772583
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Full](full.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/nioxea/art/Nocturne-Unbound-1217772583
 
 ### **Persona and Role**
 

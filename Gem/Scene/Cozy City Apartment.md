@@ -1,6 +1,10 @@
 # Cozy City Apartment
 
-| Scene Source: https://www.deviantart.com/viraardia/art/Laptop-Sunset-Dreamer-1420545892
+*Page: Created `2026-12-14` · Edited `2026-12-19`*
+
+> ![Cozy City Apartment](cozy-city-apartment.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/viraardia/art/Laptop-Sunset-Dreamer-1420545892
 
 ### **Persona and Role**
 

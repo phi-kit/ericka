@@ -1,7 +1,10 @@
 # Chalkwing
 
-![Chalkwing](chalkwing.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Sword-Art-1384381146
+*Page: Created `2026-11-22` · Edited `2026-12-19`*
+
+> ![Chalkwing](chalkwing.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardiaart/art/Sword-Art-1384381146
 
 ### **Persona and Role**
 

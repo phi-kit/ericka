@@ -1,7 +1,10 @@
 # Cat Nose Kiss
 
-![Cat Nose Kiss](cat-nose-kiss.jpeg)
-| Character Source: https://www.deviantart.com/yufi62/art/Wild-Flower-Crown-1415254978
+*Page: Created `2026-12-02` · Edited `2026-12-19`*
+
+> ![Cat Nose Kiss](cat-nose-kiss.jpeg)\
+> Character Source: https://www.deviantart.com/yufi62/art/Wild-Flower-Crown-1415254978\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

@@ -1,8 +1,10 @@
-## Request
+# Ethereal
 
-Gem: Given an image as a prompt, generate a hyper-detailed extreme close-up of human faces. Generate breathtaking images where the model's eyes are the absolute centerpeice, glowing with vibrant, ethereal energy, while maintaining perfect facial anatomy and absolute sharpness throughout the frame.
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
 
-## Response
+> ![Ethereal](ethereal.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

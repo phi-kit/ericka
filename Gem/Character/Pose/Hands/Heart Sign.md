@@ -1,7 +1,10 @@
 # Heart Sign
 
-![Heart Sign])(heart-sign.jpeg)
-| Character Source: 
+*Page: Created `2026-11-23` · Edited `2026-12-19`*
+
+> ![Heart Sign](heart-sign.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

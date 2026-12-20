@@ -1,7 +1,10 @@
 # Prismatic
 
-![Prismatic](prismatic.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Lead-Gray-Brim-Stander-1406023644
+*Page: Created `2026-11-22` · Edited `2026-12-19`*
+
+> ![Prismatic](prismatic.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardiaart/art/Lead-Gray-Brim-Stander-1406023644
 
 ### **Persona and Role**
 

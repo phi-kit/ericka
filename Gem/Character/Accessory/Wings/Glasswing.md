@@ -1,7 +1,10 @@
 # Glasswing
 
-![Glasswing](glasswing.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Reed-Cloak-Lone-Sniper-1406022340
+*Page: Created `2026-11-22` · Edited `2026-12-19`*
+
+> ![Glasswing](glasswing.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardiaart/art/Reed-Cloak-Lone-Sniper-1406022340
 
 ### **Persona and Role**
 

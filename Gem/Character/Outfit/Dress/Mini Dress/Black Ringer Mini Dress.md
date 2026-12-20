@@ -1,7 +1,10 @@
 # Black Ringer Mini Dress
 
-![Black Ringer Mini Dress](black-ringer-mini-dress.jpeg)
-| Character Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Black Ringer Mini Dress](black-ringer-mini-dress.jpeg)\
+> Character Source: https://www.pinterest.com/pin/158400111891736672/\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

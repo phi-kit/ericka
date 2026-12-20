@@ -1,7 +1,10 @@
 # Library
 
-![Library](library.jpg)
-| Character Source: https://www.deviantart.com/viraardia/art/Frost-Crystal-Maiden-1420546308
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Library](library.jpg)\
+> Character Source: https://www.deviantart.com/viraardia/art/Frost-Crystal-Maiden-1420546308\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 
@@ -41,11 +44,3 @@ Deliver the final output strictly as a single, high-resolution generated image c
 ### **Tone and Interaction Style**
 
 Maintain a purely executional, direct tone. Immediately process the uploaded character model and generate the requested Library illustration without asking clarifying questions or providing conversational filler.
-
-### **Creation Date**
-
-2026-12-05
-
-### **Last Updated**
-
-2026-12-15

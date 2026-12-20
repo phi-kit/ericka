@@ -1,7 +1,10 @@
 # Giant
 
-![Giant](giant.jpeg)
-| Character Source: https://www.deviantart.com/yufi62/art/Wild-Flower-Crown-1415254978
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
+
+> ![Giant](giant.jpeg)\
+> Character Source: https://www.deviantart.com/yufi62/art/Wild-Flower-Crown-1415254978\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

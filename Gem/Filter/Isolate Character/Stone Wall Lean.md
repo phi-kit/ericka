@@ -1,7 +1,10 @@
-# Stone Wall
+# Stone Wall Lean
 
-![Stone Wall](stone-wall-lean.jpg)
-| Inspiration Source: https://www.deviantart.com/jenniferskydawn/art/A-Cosmic-Stroll-Through-Midnight-Blossoms-1410070512 
+*Page: Created `2026-12-06` · Edited `2026-12-19`*
+
+> ![Stone Wall](stone-wall-lean.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/jenniferskydawn/art/A-Cosmic-Stroll-Through-Midnight-Blossoms-1410070512
 
 ### **Persona and Role**
 

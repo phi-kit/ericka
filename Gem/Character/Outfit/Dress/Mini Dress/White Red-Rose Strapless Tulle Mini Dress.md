@@ -1,7 +1,10 @@
 # White Red-Rose Strapless Tulle Mini Dress
 
-![White Red-Rose Strapless Tulle Mini Dress](white-red-rose-strapless-tulle-mini-dress.jpg)
-| Character Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-12-13` · Edited `2026-12-19`*
+
+> ![White Red-Rose Strapless Tulle Mini Dress](white-red-rose-strapless-tulle-mini-dress.jpg)\
+> Character Source: https://www.pinterest.com/pin/158400111891736672/\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

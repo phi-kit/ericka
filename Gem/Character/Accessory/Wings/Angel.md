@@ -1,8 +1,10 @@
 # Angel
 
-![Angel](angel.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Sunlit-Tangle-Skyward-Girl-1401451731
+*Page: Created `2026-11-22` · Edited `2026-12-19`*
 
+> ![Angel](angel.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardiaart/art/Sunlit-Tangle-Skyward-Girl-1401451731
 
 ### **Persona and Role**
 

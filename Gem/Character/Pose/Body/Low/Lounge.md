@@ -1,7 +1,10 @@
 # Lounge
 
-![Lounge](lounge.jpg)
-| Inspiration Source: https://www.deviantart.com/ardoraart/art/Pagoda-Stair-Parasol-1413640048
+*Page: Created `2026-11-30` · Edited `2026-12-19`*
+
+> ![Lounge](lounge.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardoraart/art/Pagoda-Stair-Parasol-1413640048
 
 ### **Persona and Role**
 

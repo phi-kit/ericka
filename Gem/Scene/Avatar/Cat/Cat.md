@@ -1,7 +1,10 @@
 # Cat
 
-![Cat](cat.jpeg)
-| Character Source: 
+*Page: Created `2026-11-19` · Edited `2026-12-19`*
+
+> ![Cat](cat.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

@@ -1,7 +1,10 @@
 # Cartridge
 
-![Cartridge](cartridge.jpg)
-| Inspiration Source: https://www.deviantart.com/nioxea/art/Golden-Eclipse-1291816576
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Cartridge](cartridge.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/nioxea/art/Golden-Eclipse-1291816576
 
 ### **Persona and Role**
 

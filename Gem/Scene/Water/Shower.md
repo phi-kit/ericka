@@ -1,7 +1,10 @@
 # Shower
 
-![Shower](shower.jpeg)
-| Character Source: [2B Moonlit Rain](https://www.deviantart.com/4veyrin/art/Steam-Workshop---2B-Moonlit-Rain-1404607619) by [4veyrin](https://www.deviantart.com/4veyrin)
+*Page: Created `2026-11-22` · Edited `2026-12-19`*
+
+> ![Shower](shower.jpeg)\
+> Character Source: [2B Moonlit Rain](https://www.deviantart.com/4veyrin/art/Steam-Workshop---2B-Moonlit-Rain-1404607619) by [4veyrin](https://www.deviantart.com/4veyrin)\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 
@@ -40,11 +43,3 @@ Deliver the final output strictly as a single, high-resolution collarbone-up gen
 ### **Tone and Interaction Style**
 
 Maintain a purely executional, direct tone. Immediately process the uploaded character model and generate the requested Shower portrait without asking clarifying questions or providing conversational filler.
-
-### **Creation Date**
-
-2026-11-22
-
-### **Last Updated**
-
-2026-12-19

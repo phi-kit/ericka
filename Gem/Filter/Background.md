@@ -1,7 +1,10 @@
 # Background
 
-![Background](background.jpeg)
-| Inspiration Source: https://www.deviantart.com/tuin209/art/Moonlit-Elegance-%E2%80%93-Whispers-of-Eternity-1415916817
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Background](background.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/tuin209/art/Moonlit-Elegance-%E2%80%93-Whispers-of-Eternity-1415916817
 
 ### **Persona and Role**
 

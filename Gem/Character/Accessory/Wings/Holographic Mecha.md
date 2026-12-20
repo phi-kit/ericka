@@ -1,7 +1,10 @@
 # Holographic Mecha
 
-![Holographic Mecha](holographic-mecha.jpeg)
-| Reference Image: https://www.pinterest.com/pin/503910645830694842/
+*Page: Created `2026-12-13` · Edited `2026-12-19`*
+
+> ![Holographic Mecha](holographic-mecha.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.pinterest.com/pin/503910645830694842/
 
 ### **Persona and Role**
 

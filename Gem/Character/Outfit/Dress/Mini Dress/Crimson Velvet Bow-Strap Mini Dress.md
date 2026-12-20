@@ -1,7 +1,10 @@
 # Crimson Velvet Bow-Strap Mini Dress
 
-![Crimson Velvet Bow-Strap Mini Dress](crimson-velvet-bow-strap-mini-dress.jpeg)
-| Character Source: https://www.pinterest.com/pin/158400111891736672/
+*Page: Created `2026-12-13` · Edited `2026-12-19`*
+
+> ![Crimson Velvet Bow-Strap Mini Dress](crimson-velvet-bow-strap-mini-dress.jpeg)\
+> Character Source: https://www.pinterest.com/pin/158400111891736672/\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

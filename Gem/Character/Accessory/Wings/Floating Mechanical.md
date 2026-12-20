@@ -1,7 +1,10 @@
 # Floating Mechanical
 
-![Floating Mechanical](floating_mechanical.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Ruby-Disc-Hatted-Rider-1406022074
+*Page: Created `2026-12-04` · Edited `2026-12-19`*
+
+> ![Floating Mechanical](floating_mechanical.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardiaart/art/Ruby-Disc-Hatted-Rider-1406022074
 
 ### **Persona and Role**
 

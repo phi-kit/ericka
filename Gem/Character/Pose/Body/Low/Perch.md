@@ -1,7 +1,10 @@
 # Perch
 
-![Perch](perch.jpg)
-| Inspiration Source: https://www.deviantart.com/deleted-x/art/Lansc8pe-v1.0-1413721549
+*Page: Created `2026-12-04` · Edited `2026-12-19`*
+
+> ![Perch](perch.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/deleted-x/art/Lansc8pe-v1.0-1413721549
 
 ### **Persona and Role**
 

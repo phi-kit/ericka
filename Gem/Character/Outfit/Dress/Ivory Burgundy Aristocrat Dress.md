@@ -1,6 +1,10 @@
 # Ivory Burgundy Aristocrat Dress
 
-| Inspiration Source: https://www.pinterest.com/pin/1058486718692477141/
+*Page: Created `2026-12-13` · Edited `2026-12-19`*
+
+> ![Ivory Burgundy Aristocrat Dress](ivory-burgundy-aristocrat-dress.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.pinterest.com/pin/1058486718692477141/
 
 ### **Persona and Role**
 

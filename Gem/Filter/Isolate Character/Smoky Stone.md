@@ -1,7 +1,10 @@
 # Smoky Stone
 
-![Smoky Stone](smoky-stone.jpg)
-| Inspiration Source:  https://www.deviantart.com/pebano1/art/Ciri-%28Igni%29-1416654382 
+*Page: Created `2026-12-06` · Edited `2026-12-19`*
+
+> ![Smoky Stone](smoky-stone.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/pebano1/art/Ciri-%28Igni%29-1416654382
 
 ### **Persona and Role**
 

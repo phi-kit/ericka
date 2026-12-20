@@ -1,7 +1,10 @@
 # Wall Handstand
 
-![Wall Handstand](wall-handstand.jpeg)
-| Character Source: https://www.deviantart.com/viraardia/art/Starlit-Blade-Dreamer-1394392493
+*Page: Created `2026-12-14` · Edited `2026-12-19`*
+
+> ![Wall Handstand](wall-handstand.jpeg)\
+> Character Source: https://www.deviantart.com/viraardia/art/Starlit-Blade-Dreamer-1394392493\
+> Pose Source: [TBD](#) by [TBD](#)
 
 ### **Persona and Role**
 

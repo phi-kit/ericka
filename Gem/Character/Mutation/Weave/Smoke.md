@@ -1,7 +1,10 @@
 # Smoke
 
-![Smoke](smoke.jpg)
-| Inspiration Source: https://www.deviantart.com/momdes/art/Yuna%E2%80%99s-Summoning-Light-at-Midnight-1411321710
+*Page: Created `2026-12-05` · Edited `2026-12-19`*
+
+> ![Smoke](smoke.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/momdes/art/Yuna%E2%80%99s-Summoning-Light-at-Midnight-1411321710
 
 ### **Persona and Role**
 

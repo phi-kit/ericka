@@ -1,7 +1,10 @@
-# Split Tone
+# Split-Tone
 
-![Split Tone](split-tone.jpeg)
-| Inspiration Source: https://www.deviantart.com/nioxea/art/Exploration-1416581557
+*Page: Created `2026-11-23` · Edited `2026-12-19`*
+
+> ![Split Tone](split-tone.jpeg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/nioxea/art/Exploration-1416581557
 
 ### **Persona and Role**
 

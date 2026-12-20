@@ -1,7 +1,10 @@
 # Raven
 
-![Raven](raven.jpg)
-| Inspiration Source: https://www.deviantart.com/ardiaart/art/Portrait-Beneath-Falling-Leaves-1386610021
+*Page: Created `2026-11-22` · Edited `2026-12-19`*
+
+> ![Raven](raven.jpg)\
+> Character Source: [TBD](#) by [TBD](#)\
+> Pose Source: https://www.deviantart.com/ardiaart/art/Portrait-Beneath-Falling-Leaves-1386610021
 
 ### **Persona and Role**
 
